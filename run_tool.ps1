@@ -8,7 +8,7 @@ Thanks
 
 Source:
 SpotX: https://github.com/SpotX-Official/SpotX
-My Page: https://eksan127.gitbook.io/xsn-lite/
+My Page: https://xsnlite.app
 ==================================================================================================================
 #>
 
@@ -287,7 +287,7 @@ function Get-Recommended_install {
         Write-Host " +-------------------------------------------------------------------------+"
         Write-Host " You will Installing with:"
         Write-Host " -" $recom_account "Account"
-        Write-Host " -", "$recom_lyrictext", " $recom_theme"
+        Write-Host " -", "$recom_lyrictext", "$recom_theme"
         Write-Host " -" $recom_cachetext $recom_defaultcache $recom_sizeunit
         if (Get-YesNoChoice) {
             if ($recom_account -match "Free"){
