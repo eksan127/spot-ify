@@ -8,6 +8,7 @@ In this Tool you can Set:
 # What is patched from Spotify
 - All banner and Ads blocked
 - Analytics sending has been disabled
+- Update blocked
 # Feature tools
 - Hiding podcasts, episodes, and audiobooks (Optional)
 - Custom Size Cache
